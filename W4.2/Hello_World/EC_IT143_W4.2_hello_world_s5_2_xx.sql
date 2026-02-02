@@ -1,0 +1,8 @@
+USE EC_IT143_DA;
+GO
+DROP TABLE IF EXISTS hello_world_table;
+GO
+CREATE TABLE hello_world_table (
+ id INT IDENTITY(1,1) PRIMARY KEY,
+ Message VARCHAR(50) NOT NULL
+);

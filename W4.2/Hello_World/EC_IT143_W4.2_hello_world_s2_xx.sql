@@ -1,0 +1,2 @@
+-- Step 2: Begin Answer
+-- The answer starts by returning a simple literal value using SELECT.

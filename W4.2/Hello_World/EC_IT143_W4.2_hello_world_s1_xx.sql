@@ -1,0 +1,2 @@
+-- Step 1: Question
+-- What does "Hello World" look like in SQL Server?

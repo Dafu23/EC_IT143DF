@@ -1,0 +1,2 @@
+-- Step 2: Begin creating an answer
+-- The answer will start by counting player records using an ad hoc SQL query.

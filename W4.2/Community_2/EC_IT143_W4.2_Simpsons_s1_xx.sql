@@ -1,0 +1,2 @@
+-- Step 1: Question
+-- How many records are in the Simpsons Family dataset?
